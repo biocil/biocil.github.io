@@ -39,7 +39,7 @@ module:
       target: assets
     - source: content/authors
       target: assets/authors
-      includeFiles: ['**/avatar.*']
+      files: ['**/avatar.*']
 theme: phix
 
 removePathAccents: true
