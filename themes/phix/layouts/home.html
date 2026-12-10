@@ -112,7 +112,8 @@
 
 {{ with site.GetPage "/people" }}
 {{ $current := slice }}
-{{ range .Params.groups }}{{ if not .compact }}{{ $current = $current | append .key }}{{ end }}{{ end }}
+{{- /* Home page strip: current members only. Alumni and collaborators stay on the People page. */}}
+{{ range .Params.groups }}{{ if not (or .compact (in (slice "Alumni" "External Collaborators") .key)) }}{{ $current = $current | append .key }}{{ end }}{{ end }}
 <section class="band" id="people" aria-labelledby="people-title">
   <div class="wrap">
     <div class="sec-head">
