@@ -47,4 +47,6 @@ alumni_note: Keck School of Medicine of USC and Istanbul Medipol University; mye
 user_groups:
   - External Collaborators
  
+# Order among collaborators on the People page
+weight: 3
 ---

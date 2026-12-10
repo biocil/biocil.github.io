@@ -27,6 +27,8 @@ social:
     link: https://github.com/kaanaksit
 user_groups:
   - External Collaborators
+# Order among collaborators on the People page
+weight: 4
 ---
 
 Kaan Akşit is an associate professor of computational light in the Computer Science Department of University College London, where he leads the [Computational Light Laboratory](https://complightlab.com). His research sits where light meets computation, including AI-assisted methods for imaging, graphics, fabrication and displays, and he is best known for his work on displays for 3D, virtual and augmented reality.

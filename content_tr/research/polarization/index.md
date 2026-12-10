@@ -11,6 +11,7 @@ figure_caption: İki pozlu polarizasyon DHM ile gecikme ve hızlı eksen harital
 figure_alt: İki yöntemle rekonstrükte edilmiş bir doku kesitinin gecikme ve hızlı eksen yönelimi haritaları.
 papers:
   - 2026_BOpex_Hussein
+  - 2026_AO_Cazac
 funding: [123N774]
 tags: [Polarization Digital Holographic Microscopy]
 ---
@@ -27,4 +28,4 @@ Yöntemi çift kırıcı polimer filmlerde doğruladık ve fare beyin kesitleri 
 
 ## İş birliği
 
-Bu çalışma, Moldova’daki meslektaşlarımızla yürüttüğümüz, yapılandırılmış aydınlatmalı polarizasyona duyarlı holografik mikroskopi üzerine bir TÜBİTAK–NARD ikili projesinin (2024–2026) parçasıydı.
+Bu çalışma, Moldova’daki meslektaşlarımızla yürüttüğümüz, yapılandırılmış aydınlatmalı polarizasyona duyarlı holografik mikroskopi üzerine bir TÜBİTAK–NARD ikili projesinin (2024–2026) parçasıydı. Onlarla birlikte polarizasyon DHM ile kalkojenit cam kırınımlı elemanlarda ve fare beyni dokusunda çift kırılmayı da inceledik; çalışma [Applied Optics](/tr/publication/2026_ao_cazac/) dergisinde (2026) yayımlandı.

@@ -22,6 +22,7 @@ Proje, polarizasyona duyarlı dijital holografik mikroskopi geliştirmek üzere 
 
 ## Çıktılar
 
+- [Polarizasyon DHM ile kalkojenit camlarda ve biyolojik dokularda çift kırılma analizi](/tr/publication/2026_ao_cazac/), Applied Optics 2026
 - [Tam alan Jones matrisi görüntüleme için çift çekimli polarizasyon DHM](/tr/publication/2026_bopex_hussein/), Biomedical Optics Express 2026
 - [Artırılmış gerçeklik mikroskopisi için tamamen optik seçici hedef vurgulama](/tr/publication/2026_optcon_sahloul/), Optics Continuum 2026 ([proje sayfası](/tr/projects/target-highlighting/), [ek materyal](https://opticapublishing.figshare.com/articles/journal_contribution/Supplementary_document_for_All-Optical_Selective_Target_Highlighting_for_Augmented_Reality_Microscopy_-_7967150_pdf/32886380?file=67315379))
 

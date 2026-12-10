@@ -46,4 +46,6 @@ alumni_note: Istanbul Technical University; spectrometers and MEMS
 user_groups:
   - External Collaborators
  
+# Order among collaborators on the People page
+weight: 2
 ---

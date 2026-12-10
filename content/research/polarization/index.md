@@ -11,6 +11,7 @@ figure_caption: Retardance and fast-axis maps from dual-shot polarization DHM. F
 figure_alt: Retardance and fast-axis orientation maps of a tissue section reconstructed with two methods.
 papers:
   - 2026_BOpex_Hussein
+  - 2026_AO_Cazac
 funding: [123N774]
 tags: [Polarization Digital Holographic Microscopy]
 ---
@@ -27,4 +28,4 @@ We validated the method on birefringent polymer films and applied it to mouse br
 
 ## Collaboration
 
-This work was part of a TÜBİTAK–NARD bilateral project with colleagues in Moldova (2024–2026) on polarization-sensitive holographic microscopy with structured illumination.
+This work was part of a TÜBİTAK–NARD bilateral project with colleagues in Moldova (2024–2026) on polarization-sensitive holographic microscopy with structured illumination. With them we also used polarization DHM to analyse birefringence in chalcogenide-glass diffractive elements and mouse brain tissue, published in [Applied Optics](/publication/2026_ao_cazac/) (2026).

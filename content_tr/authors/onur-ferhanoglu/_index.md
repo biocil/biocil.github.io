@@ -47,4 +47,6 @@ alumni_note: "İstanbul Teknik Üniversitesi; spektrometreler ve MEMS"
 user_groups:
   - External Collaborators
  
+# Order among collaborators on the People page
+weight: 2
 ---

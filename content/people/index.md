@@ -20,8 +20,6 @@ groups:
     title: Visitors
   - key: Alumni
     title: Alumni
-    compact: true
   - key: External Collaborators
     title: Collaborators
-    compact: true
 ---

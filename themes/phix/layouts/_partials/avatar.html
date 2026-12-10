@@ -1,6 +1,10 @@
 {{- /* Params: page (author term page), fill ("WxH"), class */ -}}
 {{- $p := .page -}}
-{{- with $p.Resources.GetMatch "avatar*" -}}
+{{- /* The photo is a page resource (content/authors/<name>/avatar.jpg). If a build does not attach it to
+       the page, fall back to the same file mounted as an asset (see module mounts in hugo.yaml). */ -}}
+{{- $img := $p.Resources.GetMatch "avatar*" -}}
+{{- if not $img }}{{ with $p.File }}{{ $img = resources.GetMatch (printf "authors/%s/avatar*" (path.Base .Dir)) }}{{ end }}{{ end -}}
+{{- with $img -}}
 {{- partial "img.html" (dict "img" . "fill" ($.fill | default "480x480") "alt" (printf (T "portrait_of") $p.Title) "class" ($.class | default "avatar")) -}}
 {{- else -}}{{- with $p.Params.avatar_url -}}
 <img src="{{ . }}" alt="{{ printf (T "portrait_of") $p.Title }}" class="{{ $.class | default "avatar" }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">

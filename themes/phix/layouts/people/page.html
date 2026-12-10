@@ -24,8 +24,13 @@
       <article class="person">
         <a href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "avatar.html" (dict "page" . "fill" (cond (eq $g.key "Principal Investigator") "900x675" "480x480")) }}</a>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{- if in (slice "Alumni" "External Collaborators") $g.key }}
+        {{- /* Alumni and collaborators: one short line (alumni_note, else role), plus the year for alumni; no bio. */}}
+        <p class="role">{{ with .Params.alumni_note }}{{ . }}{{ else }}{{ .Params.role }}{{ end }}{{ if eq $g.key "Alumni" }}{{ with .Params.year }} · {{ . }}{{ end }}{{ end }}</p>
+        {{- else }}
         <p class="role">{{ .Params.role }}</p>
         {{ with .Params.bio }}<p>{{ . | markdownify }}</p>{{ end }}
+        {{- end }}
       </article>
       {{ end }}
     </div>

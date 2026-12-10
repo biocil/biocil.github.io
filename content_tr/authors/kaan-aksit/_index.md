@@ -28,6 +28,8 @@ social:
     link: https://github.com/kaanaksit
 user_groups:
   - External Collaborators
+# Order among collaborators on the People page
+weight: 4
 ---
 
 Kaan Akşit, University College London Bilgisayar Bilimleri Bölümü’nde hesaplamalı ışık alanında doçenttir ve [Computational Light Laboratory](https://complightlab.com)’yi yönetmektedir. Araştırmaları ışığın hesaplamayla buluştuğu noktada yer alıyor; görüntüleme, bilgisayar grafiği, üretim ve ekranlar için yapay zekâ destekli yöntemleri kapsıyor. En çok 3B, sanal ve artırılmış gerçeklik ekranları üzerine çalışmalarıyla tanınıyor.

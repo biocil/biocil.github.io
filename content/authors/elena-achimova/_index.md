@@ -8,4 +8,6 @@ organizations:
 alumni_note: Moldova State University; polarization holography
 user_groups:
   - External Collaborators
+# Order among collaborators on the People page
+weight: 1
 ---

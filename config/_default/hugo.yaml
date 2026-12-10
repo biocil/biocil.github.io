@@ -32,6 +32,14 @@ module:
       sites:
         matrix:
           languages: ['*']
+    # Profile photos are also mounted as assets, so the People page can find them even when
+    # a local Hugo build does not attach them to the profile page (seen with Hugo 0.158 on macOS).
+    # Adding an assets mount replaces Hugo's default one, so the project's own assets folder is listed too.
+    - source: assets
+      target: assets
+    - source: content/authors
+      target: assets/authors
+      includeFiles: ['**/avatar.*']
 theme: phix
 
 removePathAccents: true

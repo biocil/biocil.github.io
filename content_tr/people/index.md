@@ -16,8 +16,6 @@ groups:
     title: Misafir araştırmacılar
   - key: Alumni
     title: Mezunlar
-    compact: true
   - key: External Collaborators
     title: İş birlikçiler
-    compact: true
 ---
